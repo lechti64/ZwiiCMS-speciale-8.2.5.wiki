@@ -1,0 +1,31 @@
+Lexique : 
+
+[D] est un dossier 
+
+[F] est un fichier
+
+
+
+Dossier core il contient le cœur de Zwii
+  [D] layout               Contient les différentes structure de thème
+  [D] module               Contient les modules du coeur
+  [D] vendor               Contient les librairies
+  [F] core.js.php          Coeur JavaScript de Zwii
+  [F] core.php             Coeur PHP de Zwii
+Dossier module                Contient les modules de page
+
+Dossier site il contient les données du site
+  [D] backup               Contient les 30 dernière sauvegardes automatiques du fichier data.json
+  [D] data                 Contient les fichiers de données
+    [F] data.json          Fichier de données
+    [F] custom.css         Feuille de style de la personnalisation avancée
+    [F] theme.css          Thème stocké dans le fichier data.json compilé en CSS
+  [D] file                 Contient les fichiers envoyés sur le serveur depuis le gestionnaire de fichiers
+    [D] source             Contient les fichiers
+    [D] thumb              Contient les miniatures des fichiers de type image
+
+Dossier tmp il contient les fichiers temporaire
+
+Fichier index.php est le fichier d'initialisation de Zwii
+
+Fichier .htaccess est le fichier d'accés de Zwii
