@@ -1,2 +1,2 @@
-La science c'est comme la culture : on la sème, cultive , récolte
+![](http://www.lechti64.fr/ZwiiCMS-8.1.0/site/file/source/sign1.png) La science c'est comme la culture : on la sème, cultive , récolte
 ( PAS LE POGNON MAIS LE BOULOT !!! ) et surtout on la partage en commun
